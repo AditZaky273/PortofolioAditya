@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyek - Portofolio Saya</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="logo">Aditya</a>
+            <ul>
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="proyek.html">Proyek</a></li>
+                <li><a href="tentang.html">Tentang</a></li>
+                <li><a href="kontak.html">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="content-section">
+        <h2>Proyek Saya</h2>
+        <p>Berikut adalah beberapa proyek yang telah saya kerjakan. Klik pada gambar untuk melihat detail lebih lanjut.</p>
+        
+        <div class="project-grid">
+            <div class="project-item" data-img="pariwisata.png" data-title="Website Booking Tempat Wisata" data-desc="Website booking tempat wisata yang memudahkan pengguna untuk memesan dan merencanakan perjalanan wisata mereka. Dibangun dengan teknologi modern untuk memberikan pengalaman browsing yang optimal. Fitur-fitur utama termasuk galeri foto destinasi wisata, informasi lengkap tentang tempat wisata, dan sistem booking yang mudah digunakan dengan konfirmasi real-time.">
+                <div class="project-image-wrapper">
+                    <img src="pariwisata.png" alt="Website Booking Tempat Wisata">
+                </div>
+                <h3>Website Booking Tempat Wisata</h3>
+                <p>Website booking tempat wisata dengan sistem pemesanan yang mudah dan informasi destinasi wisata yang lengkap.</p>
+                <button class="btn-small open-modal-btn">Lihat Detail</button>
+            </div>
+            <div class="project-item" data-img="bengkel.png" data-title="Sistem Manajemen Bengkel" data-desc="Sistem manajemen bengkel yang lengkap untuk mengelola layanan perbaikan kendaraan. Dilengkapi dengan fitur booking, tracking status perbaikan, dan manajemen inventori. Interface yang user-friendly memudahkan admin dan pelanggan dalam menggunakan sistem ini.">
+                <div class="project-image-wrapper">
+                    <img src="bengkel.png" alt="Proyek 2">
+                </div>
+                <h3>Sistem Manajemen Bengkel</h3>
+                <p>Sistem manajemen bengkel lengkap dengan fitur booking dan tracking status perbaikan kendaraan.</p>
+                <button class="btn-small open-modal-btn">Lihat Detail</button>
+            </div>
+            <div class="project-item" data-img="laundry.png" data-title="Aplikasi Laundry Online" data-desc="Aplikasi laundry online yang memudahkan pelanggan untuk memesan layanan cuci pakaian secara online. Fitur utama meliputi pemesanan online, tracking status cucian, notifikasi real-time, dan sistem pembayaran terintegrasi. Desain responsif memastikan pengalaman yang optimal di semua perangkat.">
+                <div class="project-image-wrapper">
+                    <img src="laundry.png" alt="Proyek 3">
+                </div>
+                <h3>Aplikasi Laundry Online</h3>
+                <p>Aplikasi laundry online dengan sistem pemesanan, tracking, dan pembayaran terintegrasi.</p>
+                <button class="btn-small open-modal-btn">Lihat Detail</button>
+            </div>
+            <!-- Tambahkan lebih banyak proyek di sini -->
+        </div>
+    </main>
+
+    <!-- Modal Structure -->
+    <div id="projectModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <div class="modal-image-container">
+                <img src="" alt="Gambar Proyek" id="modalImg">
+            </div>
+            <h2 id="modalTitle"></h2>
+            <p id="modalDesc"></p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Adit Corps. All Rights Reserved</p>
+        <div class="social-media">
+            <a href="https://github.com/AditZaky273" target="_blank"><i class="fab fa-github"></i></a>
+            <a href="https://youtube.com/@lankberz_ori?si=Qg3hrjd8vDioQ7p0" target="_blank"><i class="fab fa-youtube"></i></a>
+            <a href="https://www.facebook.com/share/1Ey9dK59dJ/" target="_blank"><i class="fab fa-facebook"></i></a>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
